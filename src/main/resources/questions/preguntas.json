@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1001,
+    "nivel": "BASICO",
+    "tema": "OPERADORES",
+    "enunciado": "¿Cuál será la salida del siguiente código?",
+    "codigo": "System.out.println(2 + 3);",
+    "opciones": ["23", "5", "Error", "2+3"],
+    "correcta": 1,
+    "pista": "Cuando ambos operandos son numéricos, Java realiza una suma aritmética antes de imprimir el resultado."
+  },
+  {
+    "id": 1002,
+    "nivel": "BASICO",
+    "tema": "VARIABLES",
+    "enunciado": "¿Qué valor imprime?",
+    "codigo": "int x = 5; System.out.println(x);",
+    "opciones": ["5", "0", "x", "Error"],
+    "correcta": 0,
+    "pista": "Una variable almacena un valor que puede recuperarse posteriormente mediante su identificador."
+  },
+  {
+    "id": 1003,
+    "nivel": "BASICO",
+    "tema": "INCREMENTO",
+    "enunciado": "¿Cuál es el valor final de x?",
+    "codigo": "int x = 5; x++; System.out.println(x);",
+    "opciones": ["4", "5", "6", "Error"],
+    "correcta": 2,
+    "pista": "El operador ++ incrementa el valor de una variable exactamente en una unidad."
+  },
+  {
+    "id": 1004,
+    "nivel": "BASICO",
+    "tema": "BOOLEAN",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "System.out.println(true);",
+    "opciones": ["1", "true", "TRUE", "Error"],
+    "correcta": 1,
+    "pista": "Los valores booleanos representan únicamente dos estados posibles: verdadero o falso."
+  },
+  {
+    "id": 1005,
+    "nivel": "BASICO",
+    "tema": "CADENAS",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "System.out.println(\"Hola\");",
+    "opciones": ["hola", "Hola", "Error", "null"],
+    "correcta": 1,
+    "pista": "Las cadenas de texto se imprimen exactamente con el contenido definido entre comillas."
+  },
+  {
+    "id": 1006,
+    "nivel": "BASICO",
+    "tema": "OPERADORES",
+    "enunciado": "¿Resultado de la operación?",
+    "codigo": "System.out.println(10 - 3);",
+    "opciones": ["13", "7", "10", "3"],
+    "correcta": 1,
+    "pista": "Analiza el operador aritmético utilizado antes de evaluar el resultado."
+  },
+  {
+    "id": 1007,
+    "nivel": "BASICO",
+    "tema": "OPERADORES",
+    "enunciado": "¿Resultado?",
+    "codigo": "System.out.println(2 * 4);",
+    "opciones": ["6", "8", "24", "Error"],
+    "correcta": 1,
+    "pista": "El operador '*' representa una multiplicación."
+  },
+  {
+    "id": 1008,
+    "nivel": "BASICO",
+    "tema": "OPERADORES",
+    "enunciado": "¿Resultado?",
+    "codigo": "System.out.println(8 / 2);",
+    "opciones": ["2", "16", "4", "8"],
+    "correcta": 2,
+    "pista": "La división entera conserva únicamente la parte entera del resultado."
+  },
+  {
+    "id": 1009,
+    "nivel": "BASICO",
+    "tema": "BOOLEAN",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "boolean activo = false; System.out.println(activo);",
+    "opciones": ["0", "false", "null", "Error"],
+    "correcta": 1,
+    "pista": "Una variable booleana almacena exclusivamente valores true o false."
+  },
+  {
+    "id": 1010,
+    "nivel": "BASICO",
+    "tema": "VARIABLES",
+    "enunciado": "¿Qué valor imprime?",
+    "codigo": "int edad = 20; System.out.println(edad + 1);",
+    "opciones": ["20", "201", "21", "Error"],
+    "correcta": 2,
+    "pista": "Evalúa primero la expresión matemática antes de imprimirla."
+  },
+  {
+    "id": 2001,
+    "nivel": "INTERMEDIO",
+    "tema": "CONDICIONALES",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "int x = 10; if(x > 5){ System.out.println(\"A\"); } else { System.out.println(\"B\"); }",
+    "opciones": ["A", "B", "AB", "Error"],
+    "correcta": 0,
+    "pista": "Evalúa cuidadosamente la condición lógica antes de determinar qué bloque se ejecutará."
+  },
+  {
+    "id": 2002,
+    "nivel": "INTERMEDIO",
+    "tema": "FOR",
+    "enunciado": "¿Cuál es la salida?",
+    "codigo": "for(int i=0;i<3;i++){ System.out.print(i); }",
+    "opciones": ["123", "012", "321", "03"],
+    "correcta": 1,
+    "pista": "Analiza el valor inicial, la condición de permanencia y el incremento."
+  },
+  {
+    "id": 2003,
+    "nivel": "INTERMEDIO",
+    "tema": "WHILE",
+    "enunciado": "¿Cuántas veces se ejecuta el ciclo?",
+    "codigo": "int i=0; while(i<4){ i++; }",
+    "opciones": ["3", "4", "5", "0"],
+    "correcta": 1,
+    "pista": "Cuenta cuántas veces la condición permanece verdadera."
+  },
+  {
+    "id": 2004,
+    "nivel": "INTERMEDIO",
+    "tema": "FOR",
+    "enunciado": "¿Cuál es la salida?",
+    "codigo": "for(int i=1;i<=3;i++){ System.out.print(i); }",
+    "opciones": ["123", "012", "321", "13"],
+    "correcta": 0,
+    "pista": "Observa el valor inicial y la condición de terminación."
+  },
+  {
+    "id": 2005,
+    "nivel": "INTERMEDIO",
+    "tema": "WHILE",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "int i=1; while(i<3){ System.out.print(i); i++; }",
+    "opciones": ["12", "123", "23", "1"],
+    "correcta": 0,
+    "pista": "Analiza cuándo se evalúa la condición del ciclo."
+  },
+  {
+    "id": 2006,
+    "nivel": "INTERMEDIO",
+    "tema": "ARREGLOS",
+    "enunciado": "¿Cuál es el valor impreso?",
+    "codigo": "int[] numeros={10,20,30}; System.out.println(numeros[1]);",
+    "opciones": ["10", "20", "30", "Error"],
+    "correcta": 1,
+    "pista": "Los arreglos comienzan en la posición 0."
+  },
+  {
+    "id": 2007,
+    "nivel": "INTERMEDIO",
+    "tema": "ARREGLOS",
+    "enunciado": "¿Cuántos elementos tiene el arreglo?",
+    "codigo": "String[] nombres={\"Ana\",\"Luis\",\"Juan\"}; System.out.println(nombres.length);",
+    "opciones": ["2", "3", "4", "0"],
+    "correcta": 1,
+    "pista": "La propiedad length devuelve la cantidad total de elementos."
+  },
+  {
+    "id": 2008,
+    "nivel": "INTERMEDIO",
+    "tema": "SWITCH",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "int dia=2; switch(dia){ case 1:System.out.print(\"L\"); break; case 2:System.out.print(\"M\"); }",
+    "opciones": ["L", "M", "LM", "Error"],
+    "correcta": 1,
+    "pista": "Switch ejecuta el case que coincide con el valor evaluado."
+  },
+  {
+    "id": 2009,
+    "nivel": "INTERMEDIO",
+    "tema": "CONDICIONALES",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "int edad=18; if(edad>=18) System.out.println(\"Mayor\");",
+    "opciones": ["Menor", "Mayor", "18", "Error"],
+    "correcta": 1,
+    "pista": "Evalúa si la condición lógica resulta verdadera."
+  },
+  {
+    "id": 2010,
+    "nivel": "INTERMEDIO",
+    "tema": "FOR",
+    "enunciado": "¿Cuántas iteraciones realiza?",
+    "codigo": "for(int i=0;i<5;i++){}",
+    "opciones": ["4", "5", "6", "0"],
+    "correcta": 1,
+    "pista": "Cuenta los valores que toma i desde el inicio hasta antes de la condición límite."
+  },
+  {
+    "id": 3001,
+    "nivel": "AVANZADO",
+    "tema": "POO",
+    "enunciado": "¿Qué representa una instancia de una clase?",
+    "codigo": "Persona p = new Persona();",
+    "opciones": [
+      "Un método",
+      "Un objeto",
+      "Una variable primitiva",
+      "Una excepción"
+    ],
+    "correcta": 1,
+    "pista": "Una clase define un molde; una instancia es una materialización concreta de dicho molde."
+  },
+  {
+    "id": 3002,
+    "nivel": "AVANZADO",
+    "tema": "HERENCIA",
+    "enunciado": "¿Qué concepto representa extends?",
+    "codigo": "class Perro extends Animal {}",
+    "opciones": [
+      "Polimorfismo",
+      "Encapsulamiento",
+      "Herencia",
+      "Sobrecarga"
+    ],
+    "correcta": 2,
+    "pista": "Permite que una clase reutilice atributos y comportamientos de otra."
+  },
+  {
+    "id": 3003,
+    "nivel": "AVANZADO",
+    "tema": "EXCEPCIONES",
+    "enunciado": "¿Qué excepción se produce?",
+    "codigo": "int x = 10 / 0;",
+    "opciones": [
+      "NullPointerException",
+      "ArithmeticException",
+      "IOException",
+      "ClassCastException"
+    ],
+    "correcta": 1,
+    "pista": "Java genera excepciones cuando ocurre una operación matemática inválida."
+  },
+  {
+    "id": 3004,
+    "nivel": "AVANZADO",
+    "tema": "ARRAYLIST",
+    "enunciado": "¿Cuál será el tamaño de la lista?",
+    "codigo": "ArrayList<String> lista=new ArrayList<>(); lista.add(\"A\"); lista.add(\"B\"); System.out.println(lista.size());",
+    "opciones": ["1", "2", "0", "Error"],
+    "correcta": 1,
+    "pista": "size() devuelve la cantidad de elementos almacenados."
+  },
+  {
+    "id": 3005,
+    "nivel": "AVANZADO",
+    "tema": "ARRAYLIST",
+    "enunciado": "¿Qué imprime?",
+    "codigo": "ArrayList<Integer> nums=new ArrayList<>(); nums.add(10); System.out.println(nums.get(0));",
+    "opciones": ["0", "10", "1", "Error"],
+    "correcta": 1,
+    "pista": "get(indice) recupera el elemento almacenado en la posición indicada."
+  },
+  {
+    "id": 3006,
+    "nivel": "AVANZADO",
+    "tema": "POLIMORFISMO",
+    "enunciado": "¿Qué concepto representa esta instrucción?",
+    "codigo": "Animal a = new Perro();",
+    "opciones": ["Herencia", "Polimorfismo", "Encapsulamiento", "Abstracción"],
+    "correcta": 1,
+    "pista": "Una referencia de un tipo puede apuntar a objetos de sus subtipos."
+  },
+  {
+    "id": 3007,
+    "nivel": "AVANZADO",
+    "tema": "ENCAPSULAMIENTO",
+    "enunciado": "¿Qué palabra clave restringe el acceso directo a un atributo?",
+    "codigo": "private String nombre;",
+    "opciones": ["public", "protected", "private", "static"],
+    "correcta": 2,
+    "pista": "El encapsulamiento protege los datos internos de una clase."
+  },
+  {
+    "id": 3008,
+    "nivel": "AVANZADO",
+    "tema": "STREAMS",
+    "enunciado": "¿Qué operación se usa para filtrar elementos?",
+    "codigo": "lista.stream().filter(x -> x > 5)",
+    "opciones": ["map", "reduce", "filter", "collect"],
+    "correcta": 2,
+    "pista": "Piensa en qué operación selecciona únicamente elementos que cumplen una condición."
+  },
+  {
+    "id": 3009,
+    "nivel": "AVANZADO",
+    "tema": "EXCEPCIONES",
+    "enunciado": "¿Qué bloque se ejecuta independientemente de si ocurre una excepción?",
+    "codigo": "try{} catch(Exception e){} finally{}",
+    "opciones": ["try", "catch", "finally", "throw"],
+    "correcta": 2,
+    "pista": "Este bloque suele utilizarse para liberar recursos."
+  },
+  {
+    "id": 3010,
+    "nivel": "AVANZADO",
+    "tema": "HERENCIA",
+    "enunciado": "¿Qué obtiene una clase hija de una clase padre?",
+    "codigo": "class Perro extends Animal {}",
+    "opciones": [
+      "Solo constructores",
+      "Atributos y métodos heredables",
+      "Solo atributos",
+      "Nada"
+    ],
+    "correcta": 1,
+    "pista": "La herencia permite reutilizar comportamiento y estructura."
+  }
+]

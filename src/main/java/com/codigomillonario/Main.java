@@ -1,17 +1,104 @@
 package com.codigomillonario;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+import com.codigomillonario.controller.JuegoController;
+import com.codigomillonario.service.JuegoService;
+import com.codigomillonario.view.JuegoView;
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.control.Alert;
+import javafx.stage.Stage;
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+public class Main extends Application {
+
+    @Override
+    public void start(Stage stage) {
+
+        JuegoView vista =
+                new JuegoView();
+
+        JuegoService juego =
+                new JuegoService();
+
+        new JuegoController(
+                vista,
+                juego
+        );
+
+        Scene scene =
+                new Scene(
+                        vista,
+                        1200,
+                        700
+                );
+
+        stage.setTitle(
+                "Código Millonario"
+        );
+
+        stage.setScene(scene);
+
+        stage.show();
+    }
+
+    private void responder(
+            int opcion,
+            JuegoService juego,
+            JuegoView vista) {
+
+        boolean correcta =
+                juego.validarRespuesta(opcion);
+
+        Alert alert =
+                new Alert(
+                        Alert.AlertType.INFORMATION
+                );
+
+        if (correcta) {
+
+            alert.setContentText(
+                    "¡Respuesta correcta!"
+            );
+
+            alert.showAndWait();
+
+            boolean hayMas =
+                    juego.siguientePregunta();
+
+            if (hayMas) {
+
+                vista.cargarPregunta(
+                        juego.obtenerPreguntaActual()
+                );
+                vista.actualizarNivelActual(
+                        juego.getIndiceActual() + 1,
+                        juego.getTotalPreguntas()
+                );
+
+            } else {
+
+                Alert fin =
+                        new Alert(
+                                Alert.AlertType.INFORMATION
+                        );
+
+                fin.setContentText(
+                        "¡Has completado la partida!"
+                );
+
+                fin.showAndWait();
+            }
+
+        } else {
+
+            alert.setContentText(
+                    "Respuesta incorrecta"
+            );
+
+            alert.showAndWait();
         }
+    }
+
+    public static void main(String[] args) {
+        launch();
     }
 }
