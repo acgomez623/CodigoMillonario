@@ -1,104 +1,31 @@
 package com.codigomillonario;
 
-import com.codigomillonario.controller.JuegoController;
-import com.codigomillonario.service.JuegoService;
-import com.codigomillonario.view.JuegoView;
-import javafx.application.Application;
-import javafx.scene.Scene;
-import javafx.scene.control.Alert;
-import javafx.stage.Stage;
+/**
+ * Clase principal de inicio para el sistema del juego Codigo Millonario.
+ * Actúa como el punto de entrada para la ejecución de la aplicación.
+ * * @author Alejandro Giraldo Guzman
+ * @author Angie Carolina Gomez Garces
+ * @author Fabian Camilo Guasca
+ * @version 1.0
+ */
+public class Main {
 
-public class Main extends Application {
-
-    @Override
-    public void start(Stage stage) {
-
-        JuegoView vista =
-                new JuegoView();
-
-        JuegoService juego =
-                new JuegoService();
-
-        new JuegoController(
-                vista,
-                juego
-        );
-
-        Scene scene =
-                new Scene(
-                        vista,
-                        1200,
-                        700
-                );
-
-        stage.setTitle(
-                "Código Millonario"
-        );
-
-        stage.setScene(scene);
-
-        stage.show();
+    /**
+     * Constructor por defecto explícito requerido por el estándar Javadoc.
+     */
+    public Main() {
+        // Constructor requerido para documentación formal
     }
 
-    private void responder(
-            int opcion,
-            JuegoService juego,
-            JuegoView vista) {
-
-        boolean correcta =
-                juego.validarRespuesta(opcion);
-
-        Alert alert =
-                new Alert(
-                        Alert.AlertType.INFORMATION
-                );
-
-        if (correcta) {
-
-            alert.setContentText(
-                    "¡Respuesta correcta!"
-            );
-
-            alert.showAndWait();
-
-            boolean hayMas =
-                    juego.siguientePregunta();
-
-            if (hayMas) {
-
-                vista.cargarPregunta(
-                        juego.obtenerPreguntaActual()
-                );
-                vista.actualizarNivelActual(
-                        juego.getIndiceActual() + 1,
-                        juego.getTotalPreguntas()
-                );
-
-            } else {
-
-                Alert fin =
-                        new Alert(
-                                Alert.AlertType.INFORMATION
-                        );
-
-                fin.setContentText(
-                        "¡Has completado la partida!"
-                );
-
-                fin.showAndWait();
-            }
-
-        } else {
-
-            alert.setContentText(
-                    "Respuesta incorrecta"
-            );
-
-            alert.showAndWait();
-        }
-    }
-
+    /**
+     * Método principal de arranque del flujo de la aplicación.
+     * * @param args Argumentos de la línea de comandos pasados al iniciar.
+     */
     public static void main(String[] args) {
-        launch();
+        System.out.printf("Hello and welcome!");
+
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("i = " + i);
+        }
     }
 }

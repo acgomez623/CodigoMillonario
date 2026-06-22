@@ -1,50 +1,72 @@
 package com.codigomillonario.model;
 
-import java.util.List;
-
+/**
+ * Representa la estructura base de una pregunta de la trivia académica.
+ * * @author Alejandro Giraldo Guzman
+ * @author Angie Carolina Gomez Garces
+ * @author Fabian Camilo Guasca
+ * @version 1.0
+ */
 public class Pregunta {
 
-    private int id;
-    private Nivel nivel;
-    private String tema;
     private String enunciado;
-    private String codigo;
-    private List<String> opciones;
-    private int correcta;
-    private String pista;
+    private String codigoAnalisis;
+    private String[] opciones;
+    private int indiceCorrecto;
+    private int dificultad;
 
-    public Pregunta() {
+    /**
+     * Constructor completo para modelar una pregunta del juego.
+     * * @param enunciado Texto descriptivo de la pregunta.
+     * @param codigoAnalisis Fragmento de código Java asociado.
+     * @param opciones Arreglo con las cuatro opciones de respuesta.
+     * @param indiceCorrecto Posición de la opción verdadera (0-3).
+     * @param dificultad Escala del nivel de complejidad de la pregunta.
+     */
+    public Pregunta(String enunciado, String codigoAnalisis, String[] opciones, int indiceCorrecto, int dificultad) {
+        this.enunciado = enunciado;
+        this.codigoAnalisis = codigoAnalisis;
+        this.opciones = opciones;
+        this.indiceCorrecto = indiceCorrecto;
+        this.dificultad = dificultad;
     }
 
-    public int getId() {
-        return id;
+    /**
+     * Compara el índice seleccionado con el índice real de la respuesta correcta.
+     * * @param indiceElegido Valor numérico de la selección del usuario.
+     * @return true si coincide con el índice correcto, false si falla.
+     */
+    public boolean verificarRespuesta(int indiceElegido) {
+        return this.indiceCorrecto == indiceElegido;
     }
 
-    public Nivel getNivel() {
-        return nivel;
-    }
+    /**
+     * Obtiene el enunciado textual de la pregunta.
+     * @return String del enunciado.
+     */
+    public String getEnunciado() { return enunciado; }
 
-    public String getTema() {
-        return tema;
-    }
+    /**
+     * Obtiene el bloque de código de análisis relacionado.
+     * @return String con el código.
+     */
+    public String getCodigoAnalisis() { return codigoAnalisis; }
 
-    public String getEnunciado() {
-        return enunciado;
-    }
+    /**
+     * Obtiene el listado completo de opciones de respuesta.
+     * @return Arreglo de Strings de opciones.
+     */
+    public String[] getOpciones() { return opciones; }
 
-    public String getCodigo() {
-        return codigo;
-    }
+    /**
+     * Obtiene la posición correcta dentro del arreglo.
+     * @return int del índice correcto.
+     */
+    public int getIndiceCorrecto() { return indiceCorrecto; }
 
-    public List<String> getOpciones() {
-        return opciones;
-    }
-
-    public int getCorrecta() {
-        return correcta;
-    }
-
-    public String getPista() {
-        return pista;
-    }
+    /**
+     * Obtiene el nivel de dificultad asignado a esta pregunta.
+     * @return int indicando la escala de dificultad.
+     */
+    public int getDificultad() { return dificultad; }
 }
