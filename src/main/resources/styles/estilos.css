@@ -1,0 +1,366 @@
+/* ==============================================
+   CODIGO MILLONARIO — Tema Visual
+   Paleta: Oscuro · Cyan · Morado · Dorado
+   ============================================== */
+
+/* --- GLOBAL --- */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #080818;
+}
+
+.scroll-bar {
+    -fx-background-color: #0D0D2A;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #2A2A5A;
+    -fx-background-radius: 4;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #3A3A7A;
+}
+.scroll-bar .track {
+    -fx-background-color: #0A0A1E;
+}
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: #0D0D2A;
+    -fx-padding: 3;
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: #2A2A5A;
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+
+/* ==============================================
+   PANTALLA DE INICIO
+   ============================================== */
+
+.inicio-root {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #060614, #0C1035, #06121E);
+}
+
+.inicio-logo {
+    -fx-font-size: 70px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, #FFD700, 22, 0.4, 0, 0);
+}
+
+.inicio-titulo {
+    -fx-font-size: 44px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00D4FF;
+    -fx-effect: dropshadow(gaussian, #00D4FF, 28, 0.55, 0, 0);
+}
+
+.inicio-subtitulo {
+    -fx-font-size: 17px;
+    -fx-text-fill: #7A8FAA;
+    -fx-font-style: italic;
+}
+
+.inicio-version {
+    -fx-font-size: 11px;
+    -fx-text-fill: #2A3B4C;
+}
+
+.deco-box {
+    -fx-background-color: #0E0E2A;
+    -fx-background-radius: 14;
+    -fx-border-color: #1E1E50;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-padding: 14 22 14 22;
+    -fx-effect: dropshadow(gaussian, #00000066, 10, 0.3, 0, 4);
+}
+
+.deco-stat-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFD700;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, #FFD70066, 8, 0.25, 0, 0);
+}
+
+.deco-stat-desc {
+    -fx-font-size: 10px;
+    -fx-text-fill: #445566;
+    -fx-alignment: center;
+}
+
+.btn-jugar {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #00D4FF, #0090DD);
+    -fx-text-fill: #060614;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 15 72 15 72;
+    -fx-background-radius: 35;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #00D4FF88, 20, 0.45, 0, 5);
+}
+.btn-jugar:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #33DDFF, #00AAFF);
+    -fx-effect: dropshadow(gaussian, #00D4FF, 30, 0.65, 0, 7);
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+}
+.btn-jugar:pressed {
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+.btn-secundario {
+    -fx-background-color: transparent;
+    -fx-text-fill: #00D4FF;
+    -fx-font-size: 14px;
+    -fx-padding: 10 42 10 42;
+    -fx-background-radius: 25;
+    -fx-border-color: #00D4FF55;
+    -fx-border-radius: 25;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+}
+.btn-secundario:hover {
+    -fx-background-color: #00D4FF18;
+    -fx-text-fill: #33DDFF;
+    -fx-border-color: #00D4FF;
+    -fx-effect: dropshadow(gaussian, #00D4FF33, 8, 0.2, 0, 0);
+}
+
+.btn-peligro {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FF475788;
+    -fx-font-size: 13px;
+    -fx-padding: 7 32 7 32;
+    -fx-background-radius: 20;
+    -fx-border-color: #FF475740;
+    -fx-border-radius: 20;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+.btn-peligro:hover {
+    -fx-background-color: #FF475714;
+    -fx-text-fill: #FF4757;
+    -fx-border-color: #FF4757;
+}
+
+
+/* ==============================================
+   JUEGO — BARRA SUPERIOR
+   ============================================== */
+
+.juego-root {
+    -fx-background-color: #080818;
+}
+
+.juego-barra-top {
+    -fx-background-color: #0C0C26;
+    -fx-padding: 13 22 13 22;
+    -fx-border-color: #1A1A44;
+    -fx-border-width: 0 0 2 0;
+    -fx-effect: dropshadow(gaussian, #000000AA, 12, 0.5, 0, 6);
+}
+
+.juego-chip-pregunta {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00D4FF;
+    -fx-background-color: #00D4FF18;
+    -fx-background-radius: 16;
+    -fx-padding: 6 16 6 16;
+    -fx-border-color: #00D4FF44;
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+}
+
+.juego-chip-puntaje {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFD700;
+    -fx-background-color: #FFD70018;
+    -fx-background-radius: 16;
+    -fx-padding: 6 16 6 16;
+    -fx-border-color: #FFD70044;
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, #FFD70044, 8, 0.2, 0, 0);
+}
+
+.juego-chip-tiempo {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: #6622AA;
+    -fx-background-radius: 18;
+    -fx-padding: 5 16 5 16;
+    -fx-min-width: 62;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, #7B2FBE88, 10, 0.4, 0, 0);
+}
+
+.juego-chip-tiempo-urgente {
+    -fx-background-color: #CC1122;
+    -fx-effect: dropshadow(gaussian, #FF2233, 18, 0.55, 0, 0);
+}
+
+.juego-label-tiempo-icono {
+    -fx-font-size: 14px;
+    -fx-text-fill: #334455;
+}
+
+
+/* ==============================================
+   JUEGO — AREA CENTRAL
+   ============================================== */
+
+.juego-centro {
+    -fx-background-color: #080818;
+    -fx-padding: 20 22 12 22;
+    -fx-spacing: 14;
+}
+
+.juego-enunciado {
+    -fx-font-size: 16px;
+    -fx-text-fill: #D0DCF0;
+    -fx-wrap-text: true;
+    -fx-line-spacing: 4;
+}
+
+.juego-codigo {
+    -fx-control-inner-background: #0C1117;
+    -fx-text-fill: #00EE88;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 13px;
+    -fx-border-color: #1A3A2A;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-padding: 10;
+}
+
+.btn-respuesta {
+    -fx-background-color: #0D0D2A;
+    -fx-text-fill: #A8B8D0;
+    -fx-font-size: 13px;
+    -fx-padding: 15 18 15 18;
+    -fx-background-radius: 10;
+    -fx-border-color: #222250;
+    -fx-border-radius: 10;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+    -fx-wrap-text: true;
+    -fx-alignment: center-left;
+    -fx-effect: dropshadow(gaussian, #00000055, 5, 0.2, 0, 3);
+}
+.btn-respuesta:hover {
+    -fx-background-color: #16163E;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #00D4FF55;
+    -fx-effect: dropshadow(gaussian, #00D4FF33, 10, 0.3, 0, 0);
+}
+.btn-respuesta:pressed {
+    -fx-background-color: #00D4FF22;
+    -fx-border-color: #00D4FF;
+    -fx-effect: dropshadow(gaussian, #00D4FF55, 14, 0.45, 0, 0);
+}
+.btn-respuesta:disabled {
+    -fx-background-color: #070710;
+    -fx-text-fill: #1E1E35;
+    -fx-border-color: #0F0F20;
+    -fx-opacity: 0.75;
+}
+
+
+/* ==============================================
+   JUEGO — PANEL LATERAL (NIVELES)
+   ============================================== */
+
+.juego-panel-lateral {
+    -fx-background-color: #0C0C26;
+    -fx-border-color: #1A1A44;
+    -fx-border-width: 0 0 0 2;
+    -fx-padding: 14 8 14 8;
+}
+
+.juego-titulo-panel {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2A3B50;
+    -fx-alignment: center;
+    -fx-padding: 0 0 12 0;
+}
+
+.lista-niveles {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-background-insets: 0;
+}
+.lista-niveles .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2C3C50;
+    -fx-font-size: 13px;
+    -fx-padding: 4 6 4 6;
+    -fx-alignment: center;
+}
+.lista-niveles .list-cell:selected {
+    -fx-background-color: #00D4FF20;
+    -fx-text-fill: #00D4FF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+.lista-niveles .list-cell:hover {
+    -fx-background-color: transparent;
+}
+.lista-niveles:focused {
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+}
+
+
+/* ==============================================
+   JUEGO — BARRA DE COMODINES
+   ============================================== */
+
+.juego-barra-comodines {
+    -fx-background-color: #0C0C26;
+    -fx-padding: 14 22 14 22;
+    -fx-spacing: 14;
+    -fx-border-color: #1A1A44;
+    -fx-border-width: 2 0 0 0;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, #000000AA, 8, 0.4, 0, -4);
+}
+
+.btn-comodin {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #151532, #0E0E22);
+    -fx-text-fill: #8888BB;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 11 30 11 30;
+    -fx-background-radius: 22;
+    -fx-border-color: #282850;
+    -fx-border-radius: 22;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #00000066, 6, 0.25, 0, 3);
+}
+.btn-comodin:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #3A1060, #280A50);
+    -fx-text-fill: #CC88FF;
+    -fx-border-color: #7B2FBE;
+    -fx-effect: dropshadow(gaussian, #7B2FBE66, 14, 0.45, 0, 0);
+}
+.btn-comodin:pressed {
+    -fx-scale-x: 0.96;
+    -fx-scale-y: 0.96;
+}
+.btn-comodin:disabled {
+    -fx-background-color: #080812;
+    -fx-text-fill: #1A1A30;
+    -fx-border-color: #0E0E1E;
+    -fx-opacity: 0.6;
+}
